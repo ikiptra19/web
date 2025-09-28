@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kontak — PT. Trans Lampung Utama</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Logo" class="logo" onerror="this.src='assets/logo-placeholder.png'">
+        <span class="brand-text">PT. Trans Lampung Utama</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Tentang</a>
+        <a href="services.html">Layanan</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Kontak Kami</h1>
+
+    <section class="contact-cards">
+      <div class="card">
+        <h4>Alamat</h4>
+        <p>Jl. Contoh No.1, Bandar Lampung, Lampung</p>
+      </div>
+      <div class="card">
+        <h4>Email</h4>
+        <p><a href="mailto:info@translampung.co.id">info@translampung.co.id</a></p>
+      </div>
+      <div class="card">
+        <h4>Telepon / WhatsApp</h4>
+        <p><a href="tel:+628123456789">+62 812-3456-789</a> <br>
+        <a href="https://wa.me/628123456789" target="_blank" rel="noopener">Chat via WhatsApp</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Formulir Kontak</h2>
+      <form id="contactForm" class="form-grid" autocomplete="off">
+        <label>Nama<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Pesan<textarea name="message" rows="5" required></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <button type="button" id="exportMessages" class="btn btn-outline">Export Pesan (Admin)</button>
+        </div>
+      </form>
+      <div id="contactResult" class="notice"></div>
+    </section>
+
+    <section>
+      <h2>Lokasi</h2>
+      <p>Ganti embed di bawah dengan URL Google Maps lokasi perusahaan.</p>
+      <!-- contoh iframe embed (ganti src dengan embed link dari Google Maps) -->
+      <div class="map-wrap">
+        <iframe src="" id="gmap" style="width:100%;height:300px;border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>&copy; <span id="year4"></span> PT. Trans Lampung Utama.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

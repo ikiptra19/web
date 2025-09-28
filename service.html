@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Layanan — PT. Trans Lampung Utama</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Logo" class="logo" onerror="this.src='assets/logo-placeholder.png'">
+        <span class="brand-text">PT. Trans Lampung Utama</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Tentang</a>
+        <a href="services.html">Layanan</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 id="pemesanan">Layanan Kami</h1>
+
+    <section>
+      <h2>Pemesanan Tiket Online</h2>
+      <p>Isi formulir pemesanan berikut untuk memesan tiket. (Demo: data disimpan lokal di browser. Untuk produksi, integrasikan ke backend atau Google Sheets).</p>
+
+      <form id="bookingForm" class="form-grid" autocomplete="off">
+        <label>Nama Pemesan<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Telepon<input type="tel" name="phone" required></label>
+        <label>Rute
+          <select name="route" required>
+            <option value="">Pilih rute</option>
+            <option value="lampung-jakarta">Lampung - Jakarta</option>
+            <option value="lampung-bandarlampung">Lampung - Bandar Lampung</option>
+            <option value="bandarlampung-bogor">Bandar Lampung - Bogor</option>
+          </select>
+        </label>
+        <label>Tanggal Berangkat<input type="date" name="date" required></label>
+        <label>Jumlah Penumpang<input type="number" name="qty" min="1" value="1" required></label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
+          <button type="button" id="exportBookings" class="btn btn-outline">Export CSV (Admin)</button>
+        </div>
+      </form>
+
+      <div id="bookingResult" class="notice"></div>
+    </section>
+
+    <section id="jadwal">
+      <h2>Jadwal & Harga</h2>
+      <table class="table">
+        <thead><tr><th>Rute</th><th>Keberangkatan</th><th>Harga</th></tr></thead>
+        <tbody>
+          <tr><td>Lampung - Jakarta</td><td>08:00, 14:00</td><td>Rp 150.000</td></tr>
+          <tr><td>Lampung - Bandar Lampung</td><td>07:00, 16:00</td><td>Rp 50.000</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>&copy; <span id="year3"></span> PT. Trans Lampung Utama.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
